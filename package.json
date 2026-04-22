@@ -14,7 +14,7 @@
     "bootstrap": "4.4.1",
     "express": "^4.16.3",
     "get-json": "1.0.1",
-    "marko": "4.13.4-1",
+    "marko": "5.38.36",
     "moment": "^2.29.1",
     "mysql": "2.18.1",
     "node-calendar": "^0.1.5",
